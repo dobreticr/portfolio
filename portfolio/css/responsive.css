@@ -1,0 +1,444 @@
+/* ============================================================
+   RESPONSIVE.CSS — All media queries
+   Breakpoints: 375px (mobile), 768px (tablet), 1440px (wide)
+   Mobile-first approach
+   ============================================================ */
+
+/* ============================================================
+   BASE — 375px and up (default mobile styles)
+   ============================================================ */
+
+/* Navigation */
+.nav-links {
+  display: none;
+}
+
+.nav-hamburger {
+  display: flex;
+}
+
+.nav-mobile-overlay {
+  display: flex;
+}
+
+/* Layout grids — single column on mobile */
+.grid-2,
+.grid-3,
+.grid-4 {
+  grid-template-columns: 1fr;
+}
+
+/* Hero */
+.hero-actions {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Process steps — stack on mobile */
+.process-steps {
+  grid-template-columns: 1fr;
+  gap: clamp(24px, 5vw, 40px);
+}
+
+.process-step {
+  flex-direction: row;
+  text-align: left;
+  padding: 0;
+  gap: 20px;
+}
+
+.process-step:not(:last-child)::after {
+  display: none;
+}
+
+.process-step-content {
+  flex: 1;
+}
+
+.process-number {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+/* Footer — stack on mobile */
+.footer-inner {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* CTA banner */
+.cta-banner-actions {
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Contact info grid */
+.contact-info-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Services grid */
+.services-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Projects grid */
+.projects-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Case study overview */
+.case-study-overview-grid {
+  grid-template-columns: 1fr;
+}
+
+/* About approach grid */
+.approach-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Featured projects */
+.featured-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Back to top on mobile */
+.back-to-top {
+  bottom: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  font-size: 1rem;
+}
+
+/* Hero background orbs — smaller on mobile */
+.hero-orb-1 {
+  width: 280px;
+  height: 280px;
+}
+
+.hero-orb-2 {
+  width: 200px;
+  height: 200px;
+}
+
+/* Approach card numbers */
+.approach-card-number {
+  font-size: 3rem;
+}
+
+/* Case study key features */
+.key-features-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Results grid */
+.results-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Stats row */
+.stats-row {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* ============================================================
+   TABLET — 768px and up
+   ============================================================ */
+
+@media (min-width: 768px) {
+
+  /* Navigation */
+  .nav-links {
+    display: flex;
+  }
+
+  .nav-hamburger {
+    display: none;
+  }
+
+  /* Layout grids */
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Hero actions */
+  .hero-actions {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  /* Process steps — 2 cols on tablet */
+  .process-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(24px, 4vw, 40px);
+  }
+
+  .process-step {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .process-step:not(:last-child)::after {
+    display: none;
+  }
+
+  .process-number {
+    margin-bottom: 20px;
+  }
+
+  /* Services grid */
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Projects grid */
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Featured grid */
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Approach grid */
+  .approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Case study overview */
+  .case-study-overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Key features */
+  .key-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Results grid */
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact info */
+  .contact-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* CTA banner actions */
+  .cta-banner-actions {
+    flex-direction: row;
+  }
+
+  /* Footer */
+  .footer-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  /* Stats row */
+  .stats-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* About section layout */
+  .about-intro-layout {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: clamp(40px, 6vw, 80px);
+  }
+
+  /* Case study hero image */
+  .case-study-hero-image {
+    aspect-ratio: 16 / 6;
+  }
+}
+
+/* ============================================================
+   DESKTOP — 1024px and up
+   ============================================================ */
+
+@media (min-width: 1024px) {
+
+  /* Layout grids */
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Process steps — 4 cols horizontal on desktop */
+  .process-steps {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+  }
+
+  .process-step {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 clamp(12px, 2vw, 24px);
+    position: relative;
+  }
+
+  .process-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 26px;
+    left: calc(50% + 26px);
+    right: calc(-50% + 26px);
+    height: 1px;
+    background: linear-gradient(90deg, var(--border-accent), var(--border));
+    display: block;
+  }
+
+  .process-number {
+    margin-bottom: 20px;
+  }
+
+  /* Services grid */
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Projects grid */
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Key features */
+  .key-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Approach grid */
+  .approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Contact layout */
+  .contact-layout {
+    grid-template-columns: 1fr 1.8fr;
+    gap: clamp(40px, 6vw, 80px);
+    align-items: start;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   WIDE — 1440px and up
+   ============================================================ */
+
+@media (min-width: 1440px) {
+
+  /* Services — 4 across */
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Wide hero layout */
+  .hero-layout {
+    min-height: calc(100vh - var(--nav-height));
+  }
+
+  /* Process connector — wider screens get more breathing room */
+  .process-step {
+    padding-inline: 32px;
+  }
+}
+
+/* ============================================================
+   SMALL MOBILE — max 480px tweaks
+   ============================================================ */
+
+@media (max-width: 480px) {
+
+  /* Filter bar — wrap */
+  .filter-bar {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 7px 16px;
+    font-size: 0.8125rem;
+  }
+
+  /* Project card footer */
+  .project-card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* CTA buttons full-width on tiny screens */
+  .hero-actions .btn-primary,
+  .hero-actions .btn-ghost {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Stats row stacks on tiny screens */
+  .stats-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Accordion trigger text smaller */
+  .accordion-trigger {
+    font-size: 0.9rem;
+  }
+
+  /* Case study overview grid single col */
+  .case-study-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Timeline adjust */
+  .timeline {
+    padding-left: 24px;
+  }
+
+  .timeline-item::before {
+    left: -21px;
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* ============================================================
+   PRINT — remove nav, animations on print
+   ============================================================ */
+
+@media print {
+  .nav,
+  .back-to-top,
+  .nav-hamburger,
+  .nav-mobile-overlay {
+    display: none !important;
+  }
+
+  .page-content {
+    padding-top: 0;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+}

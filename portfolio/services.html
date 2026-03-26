@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Services by Ronny — Frontend Development, Backend & APIs, Automation & Tooling, Full-Stack Web Apps. See pricing, process, and FAQ." />
+  <title>Services — Ronny Dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Ronny — home">R<span>.</span>dev</a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-overlay" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Hire Me</a>
+  </div>
+
+  <main class="page-content">
+
+    <!-- ============================================================
+         PAGE HEADER
+         ============================================================ -->
+    <section class="section services-hero" aria-labelledby="services-heading">
+      <div class="services-hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="services-hero-content">
+          <span class="page-hero-label reveal">Services</span>
+          <h1 id="services-heading" class="reveal delay-1">What I Build<br /><span class="accent-text">For You</span></h1>
+          <p class="services-hero-desc reveal delay-2">
+            End-to-end web development — from crafting pixel-perfect interfaces to building backend systems and automating repetitive workflows. Clean, fast, and delivered on time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICE CARDS — 4 services
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="service-cards-heading">
+      <div class="container">
+        <h2 id="service-cards-heading" class="sr-only">Service offerings</h2>
+        <div class="services-grid">
+
+          <article class="service-card reveal">
+            <div class="service-card-header">
+              <span class="service-icon" aria-hidden="true">🌐</span>
+              <div class="service-card-tag">Frontend</div>
+            </div>
+            <h3 class="service-card-title">Frontend Development</h3>
+            <p class="service-card-desc">Translating Figma designs — or your ideas — into pixel-perfect, fast-loading, responsive interfaces. Every layout works beautifully from 375px to 4K.</p>
+            <ul class="service-card-features">
+              <li>Figma-to-code implementation</li>
+              <li>Responsive &amp; mobile-first CSS</li>
+              <li>Accessible, semantic HTML</li>
+              <li>Performance-optimised assets</li>
+              <li>Smooth micro-interactions</li>
+            </ul>
+            <div class="service-card-footer">
+              <div class="tags">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Figma</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="service-card-header">
+              <span class="service-icon" aria-hidden="true">⚙️</span>
+              <div class="service-card-tag">Backend</div>
+            </div>
+            <h3 class="service-card-title">Backend &amp; APIs</h3>
+            <p class="service-card-desc">Robust server-side logic, database design, and RESTful APIs that integrate cleanly with your frontend or third-party services. Secure and scalable by default.</p>
+            <ul class="service-card-features">
+              <li>Node.js / Python REST APIs</li>
+              <li>MySQL database design</li>
+              <li>JWT &amp; session authentication</li>
+              <li>Third-party API integrations</li>
+              <li>Cron jobs &amp; scheduled tasks</li>
+            </ul>
+            <div class="service-card-footer">
+              <div class="tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Python</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="service-card-header">
+              <span class="service-icon" aria-hidden="true">🤖</span>
+              <div class="service-card-tag">Automation</div>
+            </div>
+            <h3 class="service-card-title">Automation &amp; Tooling</h3>
+            <p class="service-card-desc">Scripts, data pipelines, and AI-assisted workflows that eliminate the boring, repetitive work. From scheduled exports to Claude API integrations that save hours every week.</p>
+            <ul class="service-card-features">
+              <li>Python data pipelines</li>
+              <li>XML / JSON feed generation</li>
+              <li>Claude &amp; OpenAI API integration</li>
+              <li>Web scraping &amp; data processing</li>
+              <li>Cron-based task automation</li>
+            </ul>
+            <div class="service-card-footer">
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Claude API</span>
+                <span class="tag">Automation</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal delay-3">
+            <div class="service-card-header">
+              <span class="service-icon" aria-hidden="true">📦</span>
+              <div class="service-card-tag">Full-Stack</div>
+            </div>
+            <h3 class="service-card-title">Full-Stack Web Apps</h3>
+            <p class="service-card-desc">End-to-end product development — from database schema to deployment-ready code. One developer, full accountability, consistent quality throughout the stack.</p>
+            <ul class="service-card-features">
+              <li>Requirements &amp; scope definition</li>
+              <li>UI design &amp; frontend build</li>
+              <li>Backend API &amp; database</li>
+              <li>Testing &amp; QA</li>
+              <li>Deployment &amp; handoff docs</li>
+            </ul>
+            <div class="service-card-footer">
+              <div class="tags">
+                <span class="tag">Full-Stack</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROCESS — 4 steps
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-label" style="justify-content: center;">How It Works</span>
+          <h2 id="process-heading">From Brief to Launch</h2>
+          <p>A clear, predictable process — so you always know where your project stands.</p>
+        </div>
+
+        <div class="process-steps reveal">
+
+          <div class="process-step">
+            <div class="process-step-content">
+              <div class="process-number" aria-label="Step 1">1</div>
+              <div class="process-step-title">Discovery</div>
+              <p class="process-step-text">We talk through your goals, requirements, and constraints. I ask the right questions to scope the work accurately — no surprises later.</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-content">
+              <div class="process-number" aria-label="Step 2">2</div>
+              <div class="process-step-title">Design</div>
+              <p class="process-step-text">Wireframes or high-fidelity designs depending on scope. You review and approve before a single line of production code is written.</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-content">
+              <div class="process-number" aria-label="Step 3">3</div>
+              <div class="process-step-title">Build</div>
+              <p class="process-step-text">Development with regular check-ins. You can see progress on a staging environment. Feedback is addressed continuously, not batched at the end.</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-content">
+              <div class="process-number" aria-label="Step 4">4</div>
+              <div class="process-step-title">Launch</div>
+              <p class="process-step-text">Final QA, cross-browser testing, and deployment. Handoff includes full documentation, source code, and a short walkthrough session.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ — Accordion
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">FAQ</span>
+          <h2 id="faq-heading">Common Questions</h2>
+          <p>Everything you need to know before we start working together.</p>
+        </div>
+
+        <div class="faq-layout reveal">
+          <div class="accordion" role="list">
+
+            <div class="accordion-item" role="listitem">
+              <button
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-1"
+                id="faq-trigger-1"
+              >
+                How long does a project take?
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-body" id="faq-1" role="region" aria-labelledby="faq-trigger-1">
+                <p class="accordion-content">
+                  It depends on scope. A landing page or small frontend project typically takes 3–7 days. A full-stack web app with backend, database, and admin panel might take 3–6 weeks. I scope every project carefully during Discovery and give you a realistic timeline upfront — not an optimistic one.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item" role="listitem">
+              <button
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-2"
+                id="faq-trigger-2"
+              >
+                How do you charge?
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-body" id="faq-2" role="region" aria-labelledby="faq-trigger-2">
+                <p class="accordion-content">
+                  I charge per project with a fixed price agreed upfront. This means no time-tracking anxiety for you and no scope creep surprises for me. Payment is typically split: 50% before work starts, 50% on delivery. For longer engagements, milestone-based invoicing is available.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item" role="listitem">
+              <button
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-3"
+                id="faq-trigger-3"
+              >
+                Do you offer revisions?
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-body" id="faq-3" role="region" aria-labelledby="faq-trigger-3">
+                <p class="accordion-content">
+                  Yes. Every project includes two rounds of revisions at no extra cost, as long as they fall within the originally agreed scope. Additional revisions or scope changes are billed at an agreed hourly or project rate. I'm not looking to nickel-and-dime — reasonable adjustments are usually handled as part of the project.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item" role="listitem">
+              <button
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-4"
+                id="faq-trigger-4"
+              >
+                Can you work remotely?
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-body" id="faq-4" role="region" aria-labelledby="faq-trigger-4">
+                <p class="accordion-content">
+                  Absolutely — 100% remote is my default. I'm based in Zagreb (CET, UTC+1) and work with clients across Europe, North America, and beyond. Communication happens via email, Slack, or your preferred tool. I'm async-friendly but responsive during European business hours.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item" role="listitem">
+              <button
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-5"
+                id="faq-trigger-5"
+              >
+                Do you sign NDAs?
+                <span class="accordion-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-body" id="faq-5" role="region" aria-labelledby="faq-trigger-5">
+                <p class="accordion-content">
+                  Yes. I'm happy to sign a mutual NDA before discussing sensitive project details. Client confidentiality is standard practice — I don't share project details, client names, or code without explicit permission. For featured case studies, I always ask first.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA BANNER
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="services-cta-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <span class="section-label" style="justify-content: center;">Ready to start?</span>
+          <h2 id="services-cta-heading">Start a Project</h2>
+          <p>Tell me about what you're building. I'll get back to you within 24 hours with thoughts, questions, and a rough scope estimate.</p>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn-primary">
+              Get in Touch
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="projects.html" class="btn-ghost">See Past Work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">R<span>.</span>dev</div>
+        <p class="footer-copy">&copy; 2025 Ronny. All rights reserved.</p>
+      </div>
+      <nav class="footer-social" aria-label="Social media links">
+        <a href="https://github.com/ronny" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/ronny" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="mailto:hello@ronny.dev" aria-label="Send email to hello@ronny.dev">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top of page">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+
+  <style>
+    /* ============================================================
+       SERVICES-SPECIFIC STYLES
+       ============================================================ */
+
+    .services-hero {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .services-hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 70% 40%, rgba(154, 102, 40, 0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .services-hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+    }
+
+    .services-hero-content h1 {
+      margin-bottom: 20px;
+    }
+
+    .services-hero-desc {
+      font-size: clamp(1rem, 2vw, 1.125rem);
+      color: var(--text-secondary);
+      line-height: 1.7;
+      max-width: 100%;
+    }
+
+    .accent-text {
+      color: var(--accent);
+    }
+
+    /* Services grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(16px, 2.5vw, 24px);
+    }
+
+    @media (min-width: 768px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Service card */
+    .service-card {
+      padding: clamp(28px, 4vw, 40px);
+      background: var(--bg-glass);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: border-color var(--transition), background var(--transition), transform var(--transition), box-shadow var(--transition);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .service-card:hover {
+      border-color: var(--border-accent);
+      background: var(--bg-glass-hover);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card), var(--shadow-glow);
+    }
+
+    .service-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .service-icon {
+      font-size: 2.25rem;
+      line-height: 1;
+    }
+
+    .service-card-tag {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding: 4px 12px;
+      background: rgba(154, 102, 40, 0.08);
+      border: 1px solid rgba(154, 102, 40, 0.18);
+      border-radius: var(--radius-pill);
+    }
+
+    .service-card-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.125rem, 2vw, 1.3125rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0;
+    }
+
+    .service-card-desc {
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+      line-height: 1.7;
+      max-width: 100%;
+    }
+
+    .service-card-features {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 4px;
+      flex: 1;
+    }
+
+    .service-card-features li {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .service-card-features li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.875rem;
+    }
+
+    .service-card-footer {
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      margin-top: auto;
+    }
+
+    /* FAQ layout */
+    .faq-layout {
+      max-width: 720px;
+    }
+
+    /* Screen reader only */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</body>
+</html>

@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Case Study: Product Feed Generator — Automated XML feed pipeline for e-commerce. Python, MySQL, cron automation. Built by Ronny." />
+  <title>Case Study: Product Feed Generator — Ronny Dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Ronny — home">R<span>.</span>dev</a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-overlay" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Hire Me</a>
+  </div>
+
+  <main class="page-content">
+
+    <!-- ============================================================
+         CASE STUDY HERO
+         ============================================================ -->
+    <section class="section case-study-hero-section" aria-labelledby="cs-title">
+      <div class="cs-hero-bg" aria-hidden="true"></div>
+      <div class="container">
+
+        <!-- Breadcrumb -->
+        <nav class="cs-breadcrumb reveal" aria-label="Breadcrumb">
+          <a href="projects.html" class="cs-breadcrumb-link">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 4L6 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Back to Projects
+          </a>
+        </nav>
+
+        <div class="cs-hero-content">
+          <div class="cs-hero-meta reveal delay-1">
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Backend</span>
+            </div>
+          </div>
+
+          <h1 id="cs-title" class="cs-hero-title reveal delay-2">Product Feed<br />Generator</h1>
+          <p class="cs-hero-tagline reveal delay-3">
+            Automated XML feed pipeline for e-commerce — from 4-hour manual process to 2-minute daily automation.
+          </p>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="cs-hero-image reveal delay-4">
+          <img
+            src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop&auto=format&q=80"
+            alt="Product Feed Generator project screenshot — Python pipeline with MySQL database and XML output"
+            width="1200"
+            height="600"
+            loading="eager"
+            class="case-study-hero-image"
+          />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OVERVIEW GRID
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="cs-overview-heading">
+      <div class="container">
+        <h2 id="cs-overview-heading" class="sr-only">Project overview</h2>
+        <div class="case-study-overview-grid reveal">
+
+          <div class="cs-overview-item">
+            <div class="cs-overview-label">Client</div>
+            <div class="cs-overview-value">E-commerce retailer (anonymous)</div>
+          </div>
+
+          <div class="cs-overview-item">
+            <div class="cs-overview-label">Role</div>
+            <div class="cs-overview-value">Backend Developer</div>
+          </div>
+
+          <div class="cs-overview-item">
+            <div class="cs-overview-label">Timeline</div>
+            <div class="cs-overview-value">3 weeks</div>
+          </div>
+
+          <div class="cs-overview-item">
+            <div class="cs-overview-label">Tools Used</div>
+            <div class="cs-overview-value">Python · MySQL · Git · VS Code · Claude</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE PROBLEM
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="cs-problem-heading">
+      <div class="container">
+        <div class="cs-content-layout">
+
+          <div class="cs-content-main">
+            <div class="section-header reveal">
+              <span class="section-label">The Problem</span>
+              <h2 id="cs-problem-heading">Manual, error-prone, and slow</h2>
+            </div>
+
+            <div class="cs-prose reveal">
+              <p>The client ran a mid-size e-commerce store with a catalog of over 2,000 products. Their product feed — an XML file submitted to price comparison platforms and affiliate networks — had to be manually compiled every week.</p>
+
+              <p style="margin-top: 16px;">The process involved exporting data from their database, manually editing it in Excel, applying transformations to meet feed schema requirements, and uploading the resulting XML file. This took a dedicated staff member <strong>4+ hours every Monday morning</strong>.</p>
+
+              <p style="margin-top: 16px;">Beyond the time cost, the manual process introduced consistent errors:</p>
+            </div>
+
+            <ul class="cs-problem-list reveal delay-1">
+              <li>
+                <span class="cs-problem-icon" aria-hidden="true">⚠️</span>
+                <span>Inconsistent field formatting causing feed rejections from platforms</span>
+              </li>
+              <li>
+                <span class="cs-problem-icon" aria-hidden="true">⚠️</span>
+                <span>Price and availability data already outdated by the time the feed went live</span>
+              </li>
+              <li>
+                <span class="cs-problem-icon" aria-hidden="true">⚠️</span>
+                <span>No validation step — invalid XML occasionally crashed platform imports</span>
+              </li>
+              <li>
+                <span class="cs-problem-icon" aria-hidden="true">⚠️</span>
+                <span>Catalog updates delayed by up to a week, causing lost sales on new products</span>
+              </li>
+            </ul>
+
+            <blockquote class="cs-quote reveal delay-2">
+              <p>"We were losing Monday mornings and still ending up with a feed that was already wrong by Tuesday."</p>
+              <footer class="cs-quote-attribution">— Client, e-commerce operations lead</footer>
+            </blockquote>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE SOLUTION
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="cs-solution-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">The Solution</span>
+          <h2 id="cs-solution-heading">Automated from end to end</h2>
+        </div>
+
+        <div class="cs-solution-layout reveal">
+          <div class="cs-solution-text">
+            <p>I built a Python automation pipeline that eliminated every manual step in the process. The system queries the MySQL database directly, applies all the required data transformations, validates the output against the feed schema, and writes the final XML file — then ships it to the delivery endpoint.</p>
+
+            <p style="margin-top: 16px;">The pipeline runs daily at 06:00 via a cron job on the client's server, meaning the feed is always fresh and ready before business hours. <strong>Claude was used extensively during rapid prototyping</strong> — generating boilerplate transformation logic, writing the XML schema validator, and suggesting edge cases to handle.</p>
+
+            <p style="margin-top: 16px;">The result is a fully hands-off system with logging, error alerting, and a clean run history — so the client always knows whether last night's feed ran successfully.</p>
+          </div>
+
+          <div class="cs-solution-code-block" aria-label="Simplified pipeline pseudocode">
+            <div class="cs-code-header">
+              <span class="cs-code-dot red" aria-hidden="true"></span>
+              <span class="cs-code-dot yellow" aria-hidden="true"></span>
+              <span class="cs-code-dot green" aria-hidden="true"></span>
+              <span class="cs-code-title">pipeline.py (simplified)</span>
+            </div>
+            <pre class="cs-code"><code><span class="code-comment"># Daily product feed pipeline</span>
+<span class="code-keyword">def</span> <span class="code-fn">run_pipeline</span>():
+    <span class="code-comment"># 1. Connect and query</span>
+    products = db.<span class="code-fn">query</span>(
+        <span class="code-str">"SELECT * FROM products
+         WHERE active = 1"</span>
+    )
+
+    <span class="code-comment"># 2. Transform data</span>
+    feed_items = [
+        <span class="code-fn">transform</span>(p) <span class="code-keyword">for</span> p <span class="code-keyword">in</span> products
+    ]
+
+    <span class="code-comment"># 3. Generate XML</span>
+    xml_feed = <span class="code-fn">build_xml</span>(feed_items)
+
+    <span class="code-comment"># 4. Validate schema</span>
+    <span class="code-fn">validate_feed</span>(xml_feed, schema)
+
+    <span class="code-comment"># 5. Write output</span>
+    <span class="code-fn">write_file</span>(xml_feed, OUTPUT_PATH)
+    logger.<span class="code-fn">info</span>(<span class="code-str">"Feed: OK"</span>)</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         KEY FEATURES — 4 blocks
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="cs-features-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Key Features</span>
+          <h2 id="cs-features-heading">What the system does</h2>
+        </div>
+
+        <div class="key-features-grid reveal-stagger">
+
+          <div class="feature-block reveal">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3 class="feature-title">Automated Scheduling</h3>
+            <p class="feature-text">Runs daily at 06:00 via Linux cron. No manual trigger needed. The feed is fresh every morning before business hours begin, covering both price changes and inventory updates from overnight.</p>
+          </div>
+
+          <div class="feature-block reveal delay-1">
+            <div class="feature-icon" aria-hidden="true">🔄</div>
+            <h3 class="feature-title">Data Transformation</h3>
+            <p class="feature-text">Raw MySQL records are cleaned, normalised, and mapped to the required feed schema. Price formatting, category mapping, description sanitisation, and image URL rewriting are all handled automatically.</p>
+          </div>
+
+          <div class="feature-block reveal delay-2">
+            <div class="feature-icon" aria-hidden="true">✅</div>
+            <h3 class="feature-title">Schema Validation</h3>
+            <p class="feature-text">Before the XML is written, it is validated against the platform's XSD schema. If validation fails, the pipeline halts, logs the error, and sends an alert email — the old (valid) feed file remains in place as a fallback.</p>
+          </div>
+
+          <div class="feature-block reveal delay-3">
+            <div class="feature-icon" aria-hidden="true">📊</div>
+            <h3 class="feature-title">Logging &amp; Monitoring</h3>
+            <p class="feature-text">Every run is logged with a timestamp, item count, and execution time. Errors include stack traces and the specific product ID that caused a failure. A weekly summary email keeps the client informed without noise.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESULTS
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="cs-results-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Results</span>
+          <h2 id="cs-results-heading">The impact after deployment</h2>
+        </div>
+
+        <!-- Stats row -->
+        <div class="cs-stats-row reveal">
+          <div class="cs-stat-block">
+            <div class="cs-stat-number">2<span class="cs-stat-unit">min</span></div>
+            <div class="cs-stat-label">Feed generation time<br /><span style="color: var(--text-muted); font-size: 0.8rem;">down from 4+ hours manually</span></div>
+          </div>
+          <div class="cs-stat-divider" aria-hidden="true"></div>
+          <div class="cs-stat-block">
+            <div class="cs-stat-number">0</div>
+            <div class="cs-stat-label">Manual errors<br /><span style="color: var(--text-muted); font-size: 0.8rem;">since deployment</span></div>
+          </div>
+          <div class="cs-stat-divider" aria-hidden="true"></div>
+          <div class="cs-stat-block">
+            <div class="cs-stat-number">Daily</div>
+            <div class="cs-stat-label">Catalog updates<br /><span style="color: var(--text-muted); font-size: 0.8rem;">vs weekly before</span></div>
+          </div>
+        </div>
+
+        <!-- Result items -->
+        <div class="results-grid reveal-stagger" style="margin-top: clamp(32px, 5vw, 48px);">
+
+          <div class="result-item reveal">
+            <span class="result-icon" aria-hidden="true">⚡</span>
+            <div>
+              <strong>Feed generation: 4 hours reduced to 2 minutes (automated)</strong>
+              <p class="result-text">What once consumed an entire Monday morning now runs silently in the background — no human involvement required. Staff are freed up for higher-value tasks.</p>
+            </div>
+          </div>
+
+          <div class="result-item reveal delay-1">
+            <span class="result-icon" aria-hidden="true">✅</span>
+            <div>
+              <strong>Zero manual errors since deployment</strong>
+              <p class="result-text">The schema validation layer caught and blocked every malformed entry. Platform rejection rate dropped from occasional (causing re-submission delays) to zero.</p>
+            </div>
+          </div>
+
+          <div class="result-item reveal delay-2">
+            <span class="result-icon" aria-hidden="true">📈</span>
+            <div>
+              <strong>Client now updates catalog daily instead of weekly</strong>
+              <p class="result-text">New products appear in affiliate feeds within 24 hours of being added to the database. Price-sensitive comparison platforms now reflect live pricing daily, recovering previously lost sales.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         NEXT PROJECT CTA
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="cs-cta-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <span class="section-label" style="justify-content: center;">What's next?</span>
+          <h2 id="cs-cta-heading">Want to automate something like this?</h2>
+          <p>If you have a manual process eating into your team's time — I can probably automate it. Let's find out.</p>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn-primary">Start a Project</a>
+            <a href="projects.html" class="btn-ghost">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M10 4L6 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              All Projects
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">R<span>.</span>dev</div>
+        <p class="footer-copy">&copy; 2025 Ronny. All rights reserved.</p>
+      </div>
+      <nav class="footer-social" aria-label="Social media links">
+        <a href="https://github.com/ronny" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/ronny" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="mailto:hello@ronny.dev" aria-label="Send email to hello@ronny.dev">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top of page">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+
+  <style>
+    /* ============================================================
+       CASE STUDY SPECIFIC STYLES
+       ============================================================ */
+
+    .case-study-hero-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cs-hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 50% 30%, rgba(154, 102, 40, 0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Breadcrumb */
+    .cs-breadcrumb {
+      margin-bottom: 32px;
+    }
+
+    .cs-breadcrumb-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      transition: color var(--transition);
+    }
+
+    .cs-breadcrumb-link:hover {
+      color: var(--accent);
+    }
+
+    /* Hero content */
+    .cs-hero-content {
+      position: relative;
+      z-index: 1;
+      margin-bottom: clamp(40px, 6vw, 64px);
+    }
+
+    .cs-hero-meta {
+      margin-bottom: 20px;
+    }
+
+    .cs-hero-title {
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      margin-bottom: 20px;
+    }
+
+    .cs-hero-tagline {
+      font-size: clamp(1.0625rem, 2.2vw, 1.25rem);
+      color: var(--text-secondary);
+      line-height: 1.65;
+      max-width: 60ch;
+    }
+
+    /* Hero image */
+    .cs-hero-image {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      position: relative;
+      z-index: 1;
+    }
+
+    .case-study-hero-image {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 1;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Overview grid */
+    .case-study-overview-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      background: var(--bg-glass);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    @media (min-width: 640px) {
+      .case-study-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .case-study-overview-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .cs-overview-item {
+      padding: clamp(20px, 3vw, 32px);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cs-overview-item:last-child {
+      border-right: none;
+    }
+
+    @media (min-width: 640px) {
+      .cs-overview-item:nth-child(2),
+      .cs-overview-item:nth-child(4) {
+        border-right: none;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .cs-overview-item:nth-child(2) {
+        border-right: 1px solid var(--border);
+      }
+      .cs-overview-item:last-child {
+        border-right: none;
+      }
+    }
+
+    .cs-overview-label {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .cs-overview-value {
+      font-family: var(--font-display);
+      font-size: clamp(0.9375rem, 1.8vw, 1.0625rem);
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Content layout */
+    .cs-content-layout {
+      max-width: 760px;
+    }
+
+    .cs-prose p {
+      color: var(--text-secondary);
+      font-size: clamp(0.9375rem, 1.8vw, 1.0625rem);
+      line-height: 1.75;
+      max-width: 100%;
+    }
+
+    /* Problem list */
+    .cs-problem-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .cs-problem-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 18px;
+      background: rgba(255, 180, 0, 0.04);
+      border: 1px solid rgba(255, 180, 0, 0.12);
+      border-radius: var(--radius);
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .cs-problem-icon {
+      flex-shrink: 0;
+      font-size: 1rem;
+    }
+
+    /* Quote block */
+    .cs-quote {
+      margin-top: 32px;
+      padding: 28px 32px;
+      border-left: 3px solid var(--accent);
+      background: var(--bg-glass);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+
+    .cs-quote p {
+      font-family: var(--font-display);
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      font-style: italic;
+      color: var(--text-primary);
+      line-height: 1.55;
+      max-width: 100%;
+    }
+
+    .cs-quote-attribution {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+      font-style: normal;
+    }
+
+    /* Solution layout */
+    .cs-solution-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(32px, 5vw, 56px);
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .cs-solution-layout {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .cs-solution-text p {
+      color: var(--text-secondary);
+      font-size: clamp(0.9375rem, 1.8vw, 1.0625rem);
+      line-height: 1.75;
+      max-width: 100%;
+    }
+
+    /* Code block */
+    .cs-solution-code-block {
+      background: #0d0d14;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    .cs-code-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.03);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .cs-code-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .cs-code-dot.red { background: #ff5f57; }
+    .cs-code-dot.yellow { background: #febc2e; }
+    .cs-code-dot.green { background: #28c840; }
+
+    .cs-code-title {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-left: 6px;
+    }
+
+    .cs-code {
+      margin: 0;
+      padding: 24px 20px;
+      overflow-x: auto;
+      font-size: 0.8125rem;
+      line-height: 1.7;
+      color: #c9d1d9;
+    }
+
+    .cs-code code {
+      font-family: inherit;
+    }
+
+    .code-comment { color: #6e7681; }
+    .code-keyword { color: #ff7b72; }
+    .code-fn { color: #79c0ff; }
+    .code-str { color: #a5d6ff; }
+
+    /* Key features grid */
+    .key-features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(16px, 2.5vw, 24px);
+    }
+
+    @media (min-width: 640px) {
+      .key-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .feature-block {
+      padding: clamp(24px, 3.5vw, 36px);
+      background: var(--bg-glass);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .feature-block:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card), var(--shadow-glow);
+    }
+
+    .feature-icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .feature-title {
+      font-family: var(--font-display);
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .feature-text {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      max-width: 100%;
+    }
+
+    /* Stats row */
+    .cs-stats-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      background: var(--bg-glass);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      flex-wrap: wrap;
+    }
+
+    .cs-stat-block {
+      flex: 1;
+      min-width: 120px;
+      text-align: center;
+      padding: clamp(24px, 4vw, 40px) clamp(16px, 3vw, 32px);
+    }
+
+    .cs-stat-number {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .cs-stat-unit {
+      font-size: 0.6em;
+      vertical-align: middle;
+    }
+
+    .cs-stat-label {
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.4;
+    }
+
+    .cs-stat-divider {
+      width: 1px;
+      height: 80px;
+      background: var(--border);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 480px) {
+      .cs-stats-row {
+        flex-direction: column;
+      }
+      .cs-stat-divider {
+        width: 80px;
+        height: 1px;
+      }
+    }
+
+    /* Results grid */
+    .results-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Screen reader only */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</body>
+</html>

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Ronny — Full-Stack Web Developer based in Zagreb. CS student. Available for freelance. Clean code, mobile-first, AI-native workflow." />
+  <title>About — Ronny Dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Ronny — home">R<span>.</span>dev</a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-overlay" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Hire Me</a>
+  </div>
+
+  <main class="page-content">
+
+    <!-- ============================================================
+         PAGE HERO — INTRO
+         ============================================================ -->
+    <section class="about-hero section" aria-labelledby="about-heading">
+      <div class="about-hero-bg" aria-hidden="true">
+        <div class="about-orb"></div>
+      </div>
+      <div class="container">
+        <div class="about-intro-layout">
+
+          <div class="about-text-col">
+            <span class="page-hero-label reveal">About Me</span>
+            <h1 id="about-heading" class="reveal delay-1">Building the web<br />with purpose.</h1>
+            <p class="about-bio reveal delay-2">
+              I'm <strong>Ronny</strong>, a full-stack web developer based in <strong>Zagreb, Croatia</strong>. I'm currently studying Computer Science at the University of Zagreb while taking on freelance projects that let me apply what I learn in a real-world context.
+            </p>
+            <p class="about-bio reveal delay-3" style="margin-top: 16px;">
+              My approach is simple: write clean, maintainable code, deliver on time, and make the experience feel premium without unnecessary complexity. I work across the full stack — from designing responsive UIs to building backend APIs and automation scripts.
+            </p>
+            <p class="about-bio reveal delay-4" style="margin-top: 16px;">
+              What sets me apart is an <strong>AI-native workflow</strong>. I leverage tools like Claude and Cursor not as shortcuts, but as force-multipliers that let me prototype faster, iterate more, and solve harder problems — while keeping code quality non-negotiable.
+            </p>
+
+            <div class="about-cta-row reveal delay-5">
+              <a href="assets/ronny-cv.pdf" class="btn-primary" target="_blank" rel="noopener">
+                Download CV
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+              </a>
+              <a href="contact.html" class="btn-ghost">Get in Touch</a>
+            </div>
+          </div>
+
+          <div class="about-visual-col reveal-right">
+            <div class="about-avatar-card">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=420&h=500&fit=crop&auto=format&q=80"
+                alt="Ronny — Full-Stack Web Developer"
+                width="420"
+                height="500"
+                loading="eager"
+              />
+              <div class="about-avatar-badge">
+                <span class="about-avatar-badge-dot" aria-hidden="true"></span>
+                Available for work
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MY APPROACH — 4 cards
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">How I Work</span>
+          <h2 id="approach-heading">My Approach</h2>
+          <p>Four principles guide every project I take on.</p>
+        </div>
+
+        <div class="approach-grid reveal-stagger">
+
+          <div class="approach-card reveal">
+            <div class="approach-card-number" aria-hidden="true">01</div>
+            <h3 class="approach-card-title">Clean Code</h3>
+            <p class="approach-card-text">No cowboy code. I write modular, documented, consistent code that future-you (or your next developer) will actually understand. Reviews, linting, and meaningful commits are standard.</p>
+          </div>
+
+          <div class="approach-card reveal delay-1">
+            <div class="approach-card-number" aria-hidden="true">02</div>
+            <h3 class="approach-card-title">Mobile-First</h3>
+            <p class="approach-card-text">Every layout starts at 375px and scales up. Fluid typography, responsive grids, and touch-friendly interactions are baked in from the first line of CSS — not bolted on at the end.</p>
+          </div>
+
+          <div class="approach-card reveal delay-2">
+            <div class="approach-card-number" aria-hidden="true">03</div>
+            <h3 class="approach-card-title">AI-Native Workflow</h3>
+            <p class="approach-card-text">I use Claude and Cursor as core development tools — for rapid prototyping, code reviews, documentation, and debugging. This means faster iterations without cutting corners on quality.</p>
+          </div>
+
+          <div class="approach-card reveal delay-3">
+            <div class="approach-card-number" aria-hidden="true">04</div>
+            <h3 class="approach-card-title">Fast Delivery</h3>
+            <p class="approach-card-text">Deadlines matter. I scope accurately, communicate proactively, and ship on time. If something changes, you hear about it immediately — not the day before launch.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TECH STACK GRID
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Tech Stack</span>
+          <h2 id="skills-heading">Tools &amp; Technologies</h2>
+          <p>The technologies I use to build, ship, and automate.</p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🌐</span>HTML &amp; CSS</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">✨</span>JavaScript (ES2022+)</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🟢</span>Node.js</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🐍</span>Python</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🗄️</span>MySQL</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🔀</span>Git &amp; GitHub</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🎨</span>Figma</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🤖</span>Claude API</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">⚡</span>Cursor IDE</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🔒</span>REST APIs &amp; JWT</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">🐧</span>Linux &amp; CLI</span>
+          <span class="skill-pill"><span class="skill-pill-icon" aria-hidden="true">📦</span>npm / pip</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE TIMELINE
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Experience</span>
+          <h2 id="experience-heading">Background &amp; Timeline</h2>
+        </div>
+
+        <div class="about-timeline-layout">
+          <div class="timeline reveal-left">
+
+            <div class="timeline-item">
+              <div class="timeline-date">2024 – Present</div>
+              <div class="timeline-title">Freelance Web Developer</div>
+              <p class="timeline-sub">Remote — worldwide clients. Building websites, REST APIs, backend services, and automation tools. Specialising in fast turnaround and clean code.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">2023 – 2024</div>
+              <div class="timeline-title">Web Development Intern</div>
+              <p class="timeline-sub">Digital Solutions d.o.o., Zagreb. Assisted in frontend development for client projects, maintained CMS integrations, and built internal tooling scripts.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">2022 – Present</div>
+              <div class="timeline-title">BSc Computer Science</div>
+              <p class="timeline-sub">University of Zagreb, Faculty of Electrical Engineering and Computing. Coursework in algorithms, databases, software engineering, and web technologies.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-date">2021 – 2022</div>
+              <div class="timeline-title">Self-taught Web Development</div>
+              <p class="timeline-sub">Built first personal projects: a local business website, a task-tracking app, and a Python data scraper. Established the foundations of a full-stack skillset.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA BANNER
+         ============================================================ -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="about-cta-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <span class="section-label" style="justify-content: center;">Ready to build?</span>
+          <h2 id="about-cta-heading">Let's work together.</h2>
+          <p>Currently available for new projects. Reach out and let's talk about what you're building.</p>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn-primary">Get in Touch</a>
+            <a href="projects.html" class="btn-ghost">View Projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">R<span>.</span>dev</div>
+        <p class="footer-copy">&copy; 2025 Ronny. All rights reserved.</p>
+      </div>
+      <nav class="footer-social" aria-label="Social media links">
+        <a href="https://github.com/ronny" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/ronny" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="mailto:hello@ronny.dev" aria-label="Send email to hello@ronny.dev">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top of page">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+
+  <style>
+    /* ============================================================
+       ABOUT-SPECIFIC STYLES
+       ============================================================ */
+
+    .about-hero {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-hero-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .about-orb {
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: clamp(300px, 50vw, 700px);
+      height: clamp(300px, 50vw, 700px);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(154, 102, 40, 0.12) 0%, transparent 70%);
+      filter: blur(60px);
+      pointer-events: none;
+    }
+
+    .about-intro-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(48px, 8vw, 80px);
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (min-width: 768px) {
+      .about-intro-layout {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .about-text-col {
+      max-width: 600px;
+    }
+
+    .about-text-col h1 {
+      margin-bottom: 24px;
+    }
+
+    .about-bio {
+      color: var(--text-secondary);
+      font-size: clamp(0.9375rem, 1.8vw, 1.0625rem);
+      line-height: 1.75;
+      max-width: 100%;
+    }
+
+    .about-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .about-visual-col {
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-avatar-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-glass);
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .about-avatar-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .about-avatar-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      background: rgba(26, 21, 16, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(0, 200, 100, 0.3);
+      border-radius: 100px;
+      font-family: var(--font-display);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #00c864;
+      white-space: nowrap;
+    }
+
+    .about-avatar-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #00c864;
+      animation: pulse 2s ease infinite;
+    }
+
+    /* Approach cards */
+    .approach-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(16px, 2.5vw, 24px);
+    }
+
+    @media (min-width: 768px) {
+      .approach-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .approach-card {
+      padding: clamp(28px, 4vw, 40px);
+      background: var(--bg-glass);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      position: relative;
+      overflow: hidden;
+      transition: border-color var(--transition), background var(--transition), transform var(--transition);
+    }
+
+    .approach-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 3px;
+      height: 100%;
+      background: var(--accent);
+      opacity: 0;
+      transition: opacity var(--transition);
+    }
+
+    .approach-card:hover {
+      border-color: var(--border-accent);
+      background: var(--bg-glass-hover);
+      transform: translateY(-3px);
+    }
+
+    .approach-card:hover::before {
+      opacity: 1;
+    }
+
+    .approach-card-number {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 700;
+      color: rgba(154, 102, 40, 0.12);
+      line-height: 1;
+      margin-bottom: 16px;
+      transition: color var(--transition);
+    }
+
+    .approach-card:hover .approach-card-number {
+      color: rgba(154, 102, 40, 0.22);
+    }
+
+    .approach-card-title {
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .approach-card-text {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      max-width: 100%;
+    }
+
+    /* Timeline layout */
+    .about-timeline-layout {
+      max-width: 640px;
+    }
+  </style>
+</body>
+</html>
