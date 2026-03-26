@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HAVEN — Luxury real estate agency helping you find your perfect home." />
+  <title>HAVEN — Luxury Real Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#" class="logo">HAVEN</a>
+      <nav class="nav" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#listings" class="nav__link">Buy</a></li>
+          <li><a href="#listings" class="nav__link">Sell</a></li>
+          <li><a href="#listings" class="nav__link">Rent</a></li>
+          <li><a href="#agents" class="nav__link">Agents</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn--nav">Schedule Tour</a>
+    </div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <span class="hero__tag">Premier Real Estate Agency</span>
+        <h1 class="hero__title">Find Your<br /><em>Perfect Haven</em></h1>
+        <p class="hero__sub">Connecting discerning buyers and sellers with exceptional properties across the city's most sought-after neighborhoods.</p>
+      </div>
+      <div class="search-bar">
+        <div class="search-bar__field">
+          <label>Location</label>
+          <input type="text" placeholder="City, ZIP, or neighborhood" />
+        </div>
+        <div class="search-bar__field">
+          <label>Property Type</label>
+          <select>
+            <option>All Types</option>
+            <option>House</option>
+            <option>Condo</option>
+            <option>Townhouse</option>
+            <option>Land</option>
+          </select>
+        </div>
+        <div class="search-bar__field">
+          <label>Price Range</label>
+          <select>
+            <option>Any Price</option>
+            <option>Up to $500K</option>
+            <option>$500K – $1M</option>
+            <option>$1M – $2M</option>
+            <option>$2M+</option>
+          </select>
+        </div>
+        <div class="search-bar__field search-bar__field--sm">
+          <label>Beds</label>
+          <select>
+            <option>Any</option>
+            <option>1+</option>
+            <option>2+</option>
+            <option>3+</option>
+            <option>4+</option>
+          </select>
+        </div>
+        <div class="search-bar__field search-bar__field--sm">
+          <label>Baths</label>
+          <select>
+            <option>Any</option>
+            <option>1+</option>
+            <option>2+</option>
+            <option>3+</option>
+          </select>
+        </div>
+        <button class="btn btn--search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          Search
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-item">
+          <span class="stat-item__num" data-target="2500">0</span><span class="stat-item__plus">+</span>
+          <p>Properties Sold</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__prefix">$</span><span class="stat-item__num" data-target="2" data-decimal="1">0</span><span class="stat-item__suffix">B</span>
+          <p>In Sales Volume</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num" data-target="98">0</span><span class="stat-item__suffix">%</span>
+          <p>Client Satisfaction</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num" data-target="15">0</span>
+          <p>Years Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTINGS -->
+  <section class="listings section" id="listings">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Featured Properties</span>
+        <h2>Exceptional Homes,<br />Carefully Curated</h2>
+      </div>
+      <div class="filter-tabs" id="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="sale">For Sale</button>
+        <button class="filter-tab" data-filter="rent">For Rent</button>
+        <button class="filter-tab" data-filter="new">New Build</button>
+      </div>
+      <div class="listings__grid" id="listings-grid">
+
+        <div class="listing-card" data-type="sale">
+          <div class="listing-card__img listing-card__img--1">
+            <span class="listing-tag listing-tag--sale">For Sale</span>
+            <button class="save-btn" aria-label="Save property">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+          <div class="listing-card__body">
+            <div class="listing-card__price">$1,250,000</div>
+            <div class="listing-card__address">284 Harborview Drive, Pacific Heights</div>
+            <div class="listing-card__specs">
+              <span>4 Beds</span><span>3 Baths</span><span>2,840 sqft</span>
+            </div>
+            <a href="#" class="btn btn--card">View Details</a>
+          </div>
+        </div>
+
+        <div class="listing-card" data-type="rent">
+          <div class="listing-card__img listing-card__img--2">
+            <span class="listing-tag listing-tag--rent">For Rent</span>
+            <button class="save-btn" aria-label="Save property">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+          <div class="listing-card__body">
+            <div class="listing-card__price">$4,200<span>/mo</span></div>
+            <div class="listing-card__address">1140 Elm Street #8B, Midtown</div>
+            <div class="listing-card__specs">
+              <span>2 Beds</span><span>2 Baths</span><span>1,180 sqft</span>
+            </div>
+            <a href="#" class="btn btn--card">View Details</a>
+          </div>
+        </div>
+
+        <div class="listing-card" data-type="new">
+          <div class="listing-card__img listing-card__img--3">
+            <span class="listing-tag listing-tag--new">New Build</span>
+            <button class="save-btn" aria-label="Save property">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+          <div class="listing-card__body">
+            <div class="listing-card__price">$875,000</div>
+            <div class="listing-card__address">55 Skyline Terrace, The Heights</div>
+            <div class="listing-card__specs">
+              <span>3 Beds</span><span>2.5 Baths</span><span>1,960 sqft</span>
+            </div>
+            <a href="#" class="btn btn--card">View Details</a>
+          </div>
+        </div>
+
+        <div class="listing-card" data-type="sale">
+          <div class="listing-card__img listing-card__img--4">
+            <span class="listing-tag listing-tag--sale">For Sale</span>
+            <button class="save-btn" aria-label="Save property">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+          <div class="listing-card__body">
+            <div class="listing-card__price">$3,450,000</div>
+            <div class="listing-card__address">920 Crestwood Blvd, Hillside Estates</div>
+            <div class="listing-card__specs">
+              <span>5 Beds</span><span>4 Baths</span><span>4,200 sqft</span>
+            </div>
+            <a href="#" class="btn btn--card">View Details</a>
+          </div>
+        </div>
+
+        <div class="listing-card" data-type="rent">
+          <div class="listing-card__img listing-card__img--5">
+            <span class="listing-tag listing-tag--rent">For Rent</span>
+            <button class="save-btn" aria-label="Save property">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+          <div class="listing-card__body">
+            <div class="listing-card__price">$2,800<span>/mo</span></div>
+            <div class="listing-card__address">37 Riverside Walk, Waterfront</div>
+            <div class="listing-card__specs">
+              <span>1 Bed</span><span>1 Bath</span><span>820 sqft</span>
+            </div>
+            <a href="#" class="btn btn--card">View Details</a>
+          </div>
+        </div>
+
+        <div class="listing-card" data-type="new">
+          <div class="listing-card__img listing-card__img--6">
+            <span class="listing-tag listing-tag--new">New Build</span>
+            <button class="save-btn" aria-label="Save property">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+          <div class="listing-card__body">
+            <div class="listing-card__price">$1,895,000</div>
+            <div class="listing-card__address">Lot 12, Meridian Park, West Side</div>
+            <div class="listing-card__specs">
+              <span>4 Beds</span><span>3 Baths</span><span>3,100 sqft</span>
+            </div>
+            <a href="#" class="btn btn--card">View Details</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Simple Process</span>
+        <h2>Your Journey Home<br />Made Simple</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__num">01</div>
+          <h3>Search</h3>
+          <p>Browse our curated listings and use advanced filters to find properties that match your lifestyle and budget.</p>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step reveal">
+          <div class="step__num">02</div>
+          <h3>Tour</h3>
+          <p>Schedule private viewings with your dedicated agent at times that work for you — in-person or virtual tours available.</p>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step reveal">
+          <div class="step__num">03</div>
+          <h3>Close</h3>
+          <p>Our expert team handles negotiations, paperwork, and closing to ensure a seamless, stress-free transaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENTS -->
+  <section class="agents section" id="agents">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Team</span>
+        <h2>Expert Agents<br />At Your Service</h2>
+      </div>
+      <div class="agents__grid">
+
+        <div class="agent-card reveal">
+          <div class="agent-card__avatar agent-card__avatar--1">SM</div>
+          <h3>Sarah Mitchell</h3>
+          <p class="agent-card__title">Senior Listing Agent</p>
+          <div class="agent-card__stats">
+            <span>48 Listings</span>
+            <span class="stars">★★★★★</span>
+          </div>
+          <a href="#contact" class="btn btn--outline">Contact</a>
+        </div>
+
+        <div class="agent-card reveal">
+          <div class="agent-card__avatar agent-card__avatar--2">JK</div>
+          <h3>James Kim</h3>
+          <p class="agent-card__title">Luxury Properties Specialist</p>
+          <div class="agent-card__stats">
+            <span>62 Listings</span>
+            <span class="stars">★★★★★</span>
+          </div>
+          <a href="#contact" class="btn btn--outline">Contact</a>
+        </div>
+
+        <div class="agent-card reveal">
+          <div class="agent-card__avatar agent-card__avatar--3">RP</div>
+          <h3>Rachel Patel</h3>
+          <p class="agent-card__title">Buyer's Agent</p>
+          <div class="agent-card__stats">
+            <span>35 Listings</span>
+            <span class="stars">★★★★★</span>
+          </div>
+          <a href="#contact" class="btn btn--outline">Contact</a>
+        </div>
+
+        <div class="agent-card reveal">
+          <div class="agent-card__avatar agent-card__avatar--4">DW</div>
+          <h3>David Walsh</h3>
+          <p class="agent-card__title">Commercial & Investment</p>
+          <div class="agent-card__stats">
+            <span>71 Listings</span>
+            <span class="stars">★★★★★</span>
+          </div>
+          <a href="#contact" class="btn btn--outline">Contact</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEIGHBORHOODS -->
+  <section class="neighborhoods section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Explore</span>
+        <h2>Featured<br />Neighborhoods</h2>
+      </div>
+      <div class="neighborhoods__grid">
+        <div class="neighborhood-card neighborhood-card--1 reveal">
+          <div class="neighborhood-card__body">
+            <h3>Pacific Heights</h3>
+            <p>Avg. $2.1M · 34 Properties</p>
+          </div>
+        </div>
+        <div class="neighborhood-card neighborhood-card--2 reveal">
+          <div class="neighborhood-card__body">
+            <h3>Midtown</h3>
+            <p>Avg. $850K · 87 Properties</p>
+          </div>
+        </div>
+        <div class="neighborhood-card neighborhood-card--3 reveal">
+          <div class="neighborhood-card__body">
+            <h3>Waterfront</h3>
+            <p>Avg. $1.6M · 22 Properties</p>
+          </div>
+        </div>
+        <div class="neighborhood-card neighborhood-card--4 reveal">
+          <div class="neighborhood-card__body">
+            <h3>The Heights</h3>
+            <p>Avg. $1.1M · 58 Properties</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MORTGAGE CALCULATOR -->
+  <section class="calculator section" id="calculator">
+    <div class="container">
+      <div class="calculator__inner">
+        <div class="calculator__info">
+          <span class="section-tag">Finance Tool</span>
+          <h2>Mortgage<br />Calculator</h2>
+          <p>Estimate your monthly payment instantly. Adjust the sliders to explore different scenarios.</p>
+        </div>
+        <div class="calculator__form">
+          <div class="calc-field">
+            <label>Loan Amount: <strong id="loan-display">$500,000</strong></label>
+            <input type="range" id="loan-amount" min="100000" max="5000000" step="50000" value="500000" />
+          </div>
+          <div class="calc-field">
+            <label>Interest Rate: <strong id="rate-display">6.5%</strong></label>
+            <input type="range" id="interest-rate" min="1" max="15" step="0.1" value="6.5" />
+          </div>
+          <div class="calc-field">
+            <label>Loan Term: <strong id="term-display">30 years</strong></label>
+            <input type="range" id="loan-term" min="5" max="30" step="5" value="30" />
+          </div>
+          <div class="calc-result">
+            <p>Estimated Monthly Payment</p>
+            <div class="calc-result__amount" id="monthly-payment">$3,160</div>
+            <p class="calc-result__note">Principal & interest only. Does not include taxes or insurance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Client Stories</span>
+        <h2>What Our Clients Say</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"HAVEN made our home search effortless. James found us our dream property in Pacific Heights within three weeks — well above our expectations."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">TL</div>
+            <div>
+              <strong>Thomas & Lisa Chen</strong>
+              <span>Purchased in Pacific Heights</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"We sold our home 12% over asking price in just 6 days. Sarah's staging advice and marketing strategy were exceptional."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">MR</div>
+            <div>
+              <strong>Marcus Rodriguez</strong>
+              <span>Sold in Midtown</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"As first-time buyers, we were nervous about the process. Rachel held our hand every step of the way. We couldn't be happier with our new home."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AK</div>
+            <div>
+              <strong>Aisha & Kevin Park</strong>
+              <span>Purchased in The Heights</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__visual">
+          <div class="about__image-block"></div>
+          <div class="about__badge">
+            <span class="about__badge-num">15</span>
+            <span>Years of<br />Excellence</span>
+          </div>
+        </div>
+        <div class="about__content reveal">
+          <span class="section-tag">Our Story</span>
+          <h2>More Than Transactions —<br /><em>We Build Futures</em></h2>
+          <p>Founded in 2010, HAVEN has grown from a boutique agency to one of the city's most trusted names in luxury real estate. We believe every client deserves personalized attention, market expertise, and unwavering commitment.</p>
+          <p>Our team of 24 licensed agents brings decades of combined experience, local knowledge, and genuine passion for connecting people with spaces they love.</p>
+          <ul class="about__list">
+            <li>✓ Personalized buyer & seller representation</li>
+            <li>✓ Market-leading digital marketing for listings</li>
+            <li>✓ Complimentary home valuation</li>
+            <li>✓ Full-service relocation support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__info reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2>Let's Find Your<br />Dream Home</h2>
+          <p>Our team is ready to help you navigate the market. Reach out for a free consultation.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>280 Madison Avenue, Suite 1200, New York, NY 10016</span>
+            </div>
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9A16 16 0 0 0 15.1 16.09l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>(212) 555-0192</span>
+            </div>
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>hello@havenrealty.com</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="cf-name">Full Name</label>
+              <input type="text" id="cf-name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-field">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" placeholder="jane@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="cf-phone">Phone</label>
+              <input type="tel" id="cf-phone" placeholder="(212) 555-0100" />
+            </div>
+            <div class="form-field">
+              <label for="cf-interest">I'm interested in</label>
+              <select id="cf-interest">
+                <option>Buying</option>
+                <option>Selling</option>
+                <option>Renting</option>
+                <option>Investment</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" rows="4" placeholder="Tell us about the property you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Schedule Free Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--light">HAVEN</a>
+          <p>Connecting exceptional people with exceptional properties since 2010.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Properties</h4>
+          <ul>
+            <li><a href="#">For Sale</a></li>
+            <li><a href="#">For Rent</a></li>
+            <li><a href="#">New Builds</a></li>
+            <li><a href="#">Luxury Homes</a></li>
+            <li><a href="#">Commercial</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About HAVEN</a></li>
+            <li><a href="#">Meet Our Agents</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Free Home Valuation</a></li>
+            <li><a href="#">Mortgage Calculator</a></li>
+            <li><a href="#">Relocation Services</a></li>
+            <li><a href="#">Property Management</a></li>
+            <li><a href="#">Investment Advisory</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 HAVEN Realty Group. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Fair Housing</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

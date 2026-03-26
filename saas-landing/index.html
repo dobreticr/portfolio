@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FlowDesk — Project management and team collaboration SaaS. Ship faster, together." />
+  <title>FlowDesk — Ship Faster. Together.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#" class="logo">
+        <span class="logo__icon">◆</span>FlowDesk
+      </a>
+      <nav class="nav" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#features" class="nav__link">Features</a></li>
+          <li><a href="#pricing" class="nav__link">Pricing</a></li>
+          <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="header__ctas">
+        <a href="#" class="btn btn--ghost">Log In</a>
+        <a href="#pricing" class="btn btn--primary">Start Free Trial</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <div class="hero__badge">✨ New: AI-powered task suggestions</div>
+          <h1 class="hero__title">Ship Faster.<br /><span class="gradient-text">Together.</span></h1>
+          <p class="hero__sub">FlowDesk brings your team's tasks, timelines, and conversations into one intuitive workspace — so nothing falls through the cracks.</p>
+          <div class="hero__ctas">
+            <a href="#pricing" class="btn btn--primary btn--lg">Start Free Trial</a>
+            <a href="#" class="btn btn--ghost btn--lg">
+              <span class="play-icon">▶</span> Watch Demo
+            </a>
+          </div>
+          <p class="hero__note">No credit card required · Free for 14 days</p>
+        </div>
+        <div class="hero__visual">
+          <!-- CSS Kanban board mockup -->
+          <div class="app-mockup">
+            <div class="mockup__bar">
+              <span class="mockup__dot mockup__dot--r"></span>
+              <span class="mockup__dot mockup__dot--y"></span>
+              <span class="mockup__dot mockup__dot--g"></span>
+              <span class="mockup__title">FlowDesk — Q2 Sprint</span>
+            </div>
+            <div class="mockup__body">
+              <div class="kanban-col">
+                <div class="kanban-col__head">To Do <span class="k-count">4</span></div>
+                <div class="k-card k-card--purple">Design system audit</div>
+                <div class="k-card">API rate limiting</div>
+                <div class="k-card k-card--blue">Onboarding flow v2</div>
+                <div class="k-card">Update changelog</div>
+              </div>
+              <div class="kanban-col">
+                <div class="kanban-col__head">In Progress <span class="k-count k-count--blue">3</span></div>
+                <div class="k-card k-card--blue k-card--active">Auth refactor</div>
+                <div class="k-card k-card--active">Mobile nav</div>
+                <div class="k-card k-card--purple k-card--active">Analytics dashboard</div>
+              </div>
+              <div class="kanban-col">
+                <div class="kanban-col__head">Done <span class="k-count k-count--green">5</span></div>
+                <div class="k-card k-card--done">Search indexing ✓</div>
+                <div class="k-card k-card--done">Dark mode ✓</div>
+                <div class="k-card k-card--done">CSV export ✓</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="social-proof">
+    <div class="container">
+      <p class="social-proof__label">Trusted by 10,000+ teams worldwide</p>
+      <div class="company-logos">
+        <span>Acme Corp</span>
+        <span>NovaTech</span>
+        <span>Pinnacle</span>
+        <span>Helix</span>
+        <span>Stratosphere</span>
+        <span>Quorum</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Everything You Need</span>
+        <h2>Built for teams<br /><span class="gradient-text">that move fast</span></h2>
+        <p class="section-sub">From solo founders to enterprise teams — FlowDesk scales with you.</p>
+      </div>
+      <div class="features__grid">
+        <div class="feature-card reveal">
+          <div class="feature-card__icon feature-card__icon--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Task Management</h3>
+          <p>Kanban boards, list views, and calendar views. Assign, prioritize, and track every task with ease.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-card__icon feature-card__icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Real-time Collaboration</h3>
+          <p>Comments, mentions, and live cursors. Your whole team stays in sync without endless meetings.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-card__icon feature-card__icon--sky">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3>Analytics Dashboard</h3>
+          <p>Velocity charts, burndown graphs, and sprint reports. Make decisions backed by real data.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-card__icon feature-card__icon--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </div>
+          <h3>Integrations</h3>
+          <p>Connect with GitHub, Slack, Figma, Jira, and 50+ other tools you already use.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-card__icon feature-card__icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Time Tracking</h3>
+          <p>Built-in timers and manual logging. Understand where your team's time actually goes.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-card__icon feature-card__icon--sky">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Custom Workflows</h3>
+          <p>Automate repetitive tasks with triggers, rules, and no-code automation recipes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Simple Setup</span>
+        <h2>Up and running<br />in <span class="gradient-text">under 5 minutes</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__num">1</div>
+          <div class="step__shape step__shape--purple"></div>
+          <h3>Create Your Workspace</h3>
+          <p>Sign up and invite your team. Import existing tasks from Trello, Notion, or spreadsheets in one click.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step__num">2</div>
+          <div class="step__shape step__shape--blue"></div>
+          <h3>Set Up Your Projects</h3>
+          <p>Build boards that match your workflow — Scrum, Kanban, or a custom process that works for your team.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step__num">3</div>
+          <div class="step__shape step__shape--sky"></div>
+          <h3>Ship Together</h3>
+          <p>Collaborate in real time, hit your deadlines, and watch your velocity climb every sprint.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2>Plans for every<br /><span class="gradient-text">team size</span></h2>
+      </div>
+      <div class="pricing__grid">
+        <div class="pricing-card reveal">
+          <h3>Free</h3>
+          <div class="pricing-card__price">$0<span>/mo</span></div>
+          <p class="pricing-card__sub">Perfect for individuals and tiny teams</p>
+          <ul class="pricing-card__features">
+            <li>✓ Up to 3 projects</li>
+            <li>✓ 5 team members</li>
+            <li>✓ Kanban & list views</li>
+            <li>✓ Basic integrations</li>
+            <li class="disabled">✗ Analytics dashboard</li>
+            <li class="disabled">✗ Time tracking</li>
+            <li class="disabled">✗ Custom workflows</li>
+          </ul>
+          <a href="#" class="btn btn--outline btn--full">Get Started Free</a>
+        </div>
+        <div class="pricing-card pricing-card--featured reveal">
+          <div class="pricing-card__badge">Most Popular</div>
+          <h3>Pro</h3>
+          <div class="pricing-card__price">$12<span>/mo per user</span></div>
+          <p class="pricing-card__sub">For growing teams who move fast</p>
+          <ul class="pricing-card__features">
+            <li>✓ Unlimited projects</li>
+            <li>✓ Unlimited team members</li>
+            <li>✓ All views + Calendar</li>
+            <li>✓ 50+ integrations</li>
+            <li>✓ Analytics dashboard</li>
+            <li>✓ Time tracking</li>
+            <li class="disabled">✗ Custom workflows</li>
+          </ul>
+          <a href="#" class="btn btn--gradient btn--full">Start Free Trial</a>
+        </div>
+        <div class="pricing-card reveal">
+          <h3>Team</h3>
+          <div class="pricing-card__price">$29<span>/mo per user</span></div>
+          <p class="pricing-card__sub">For teams that need full control</p>
+          <ul class="pricing-card__features">
+            <li>✓ Everything in Pro</li>
+            <li>✓ Custom workflows</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ SSO & SAML</li>
+            <li>✓ Priority support</li>
+            <li>✓ Audit logs</li>
+            <li>✓ Custom branding</li>
+          </ul>
+          <a href="#" class="btn btn--outline btn--full">Start Free Trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Social Proof</span>
+        <h2>Loved by<br /><span class="gradient-text">10,000+ teams</span></h2>
+      </div>
+      <div class="testimonials-carousel">
+        <div class="testimonials-track" id="test-track">
+          <div class="test-slide">
+            <div class="test-card">
+              <div class="test-stars">★★★★★</div>
+              <p>"FlowDesk cut our sprint planning time in half. The automated workflows are a game-changer for our dev team."</p>
+              <div class="test-author"><div class="test-av test-av--1">SP</div><div><strong>Sarah Park</strong><span>CTO, NovaTech</span></div></div>
+            </div>
+            <div class="test-card">
+              <div class="test-stars">★★★★★</div>
+              <p>"Finally, a PM tool that doesn't feel like a chore. Our remote team is more aligned than ever."</p>
+              <div class="test-author"><div class="test-av test-av--2">MJ</div><div><strong>Marcus Johnson</strong><span>Product Lead, Helix</span></div></div>
+            </div>
+          </div>
+          <div class="test-slide">
+            <div class="test-card">
+              <div class="test-stars">★★★★★</div>
+              <p>"We replaced three tools with FlowDesk. The integrations are seamless and support is incredible."</p>
+              <div class="test-author"><div class="test-av test-av--3">RC</div><div><strong>Rachel Chen</strong><span>Engineering Manager, Pinnacle</span></div></div>
+            </div>
+            <div class="test-card">
+              <div class="test-stars">★★★★★</div>
+              <p>"The analytics dashboard gives me exactly the visibility I need for stakeholder updates. 10/10."</p>
+              <div class="test-author"><div class="test-av test-av--4">DK</div><div><strong>David Kim</strong><span>VP of Product, Stratosphere</span></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-nav">
+          <button class="t-dot active" data-slide="0"></button>
+          <button class="t-dot" data-slide="1"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Questions</span>
+        <h2>Frequently asked<br /><span class="gradient-text">questions</span></h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq-item reveal">
+          <button class="faq-item__q">Is there a free trial?<span class="faq-icon">+</span></button>
+          <div class="faq-item__a">Yes! All paid plans come with a 14-day free trial. No credit card required. You'll have full access to every feature during the trial period.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q">Can I import data from other tools?<span class="faq-icon">+</span></button>
+          <div class="faq-item__a">Absolutely. FlowDesk supports one-click import from Trello, Asana, Notion, Jira, and CSV files. Your data moves over cleanly, including task history and attachments.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q">How does the per-user pricing work?<span class="faq-icon">+</span></button>
+          <div class="faq-item__a">You only pay for active members — anyone who logs in within a billing cycle. Guests and viewers are always free. You can add or remove seats at any time and we'll prorate the difference.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q">Is my data secure?<span class="faq-icon">+</span></button>
+          <div class="faq-item__a">Security is our top priority. FlowDesk is SOC 2 Type II certified, GDPR compliant, and uses end-to-end encryption. Your data is backed up daily and never sold to third parties.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q">What integrations are supported?<span class="faq-icon">+</span></button>
+          <div class="faq-item__a">FlowDesk integrates with GitHub, GitLab, Slack, Microsoft Teams, Figma, Notion, Google Drive, Zapier, and 50+ more. We're constantly adding new integrations based on user requests.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner__glow"></div>
+    <div class="container">
+      <div class="cta-banner__inner">
+        <h2>Ready to ship faster?</h2>
+        <p>Join 10,000+ teams already using FlowDesk. Start your free 14-day trial today.</p>
+        <form class="cta-banner__form" id="cta-form">
+          <input type="email" placeholder="Enter your work email" required />
+          <button type="submit" class="btn btn--primary">Get Started Free</button>
+        </form>
+        <p class="cta-banner__note">No credit card required. Free forever plan available.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="logo"><span class="logo__icon">◆</span>FlowDesk</a>
+          <p>The modern project management platform built for fast-moving teams.</p>
+          <div class="footer__social">
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Guides</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Status Page</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 FlowDesk Inc. All rights reserved.</p>
+        <div><a href="#">Privacy Policy</a> · <a href="#">Terms</a> · <a href="#">Security</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

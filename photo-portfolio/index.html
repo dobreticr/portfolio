@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan — Documentary &amp; Portrait Photographer. A portfolio of light, moment, and story." />
+  <title>LENS — Alex Morgan Photography</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="loading">
+
+  <!-- Scroll progress indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Custom cursor -->
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="LENS — back to top">LENS</a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero" aria-label="Introduction">
+
+      <!-- Left: typography -->
+      <div class="hero-text-side">
+        <span class="hero-overline">Alex Morgan Photography</span>
+
+        <h1 class="hero-headline">
+          Light.<br />
+          <em>Moment.</em><br />
+          Story.
+        </h1>
+
+        <p class="hero-subtitle">
+          Documentary &amp; Portrait Photography — capturing the quiet truths that words can never fully hold.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#work" class="btn-primary">
+            View Portfolio
+            <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16" aria-hidden="true">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn-ghost-light">
+            Book a Session
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14" aria-hidden="true">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-scroll-indicator" aria-hidden="true">
+          <div class="scroll-line"></div>
+          <span class="scroll-text">Scroll</span>
+        </div>
+      </div>
+
+      <!-- Right: CSS art -->
+      <div class="hero-art-side" aria-hidden="true">
+        <div class="hero-art-canvas">
+          <!-- Bokeh layers -->
+          <div class="art-bokeh art-bokeh-1"></div>
+          <div class="art-bokeh art-bokeh-2"></div>
+          <div class="art-bokeh art-bokeh-3"></div>
+          <div class="art-bokeh art-bokeh-4"></div>
+
+          <!-- Abstract portrait silhouette -->
+          <div class="art-silhouette"></div>
+
+          <!-- Grid overlay -->
+          <div class="art-grid-overlay"></div>
+
+          <!-- Light streaks (shutter effect) -->
+          <div class="art-streak art-streak-1"></div>
+          <div class="art-streak art-streak-2"></div>
+          <div class="art-streak art-streak-3"></div>
+
+          <!-- Lens flare -->
+          <div class="art-lens-flare"></div>
+          <div class="art-flare-2"></div>
+
+          <!-- Film grain -->
+          <div class="art-grain"></div>
+
+          <!-- Corner decoration brackets -->
+          <div class="art-corner-tl"></div>
+          <div class="art-corner-br"></div>
+
+          <!-- f-stop annotation -->
+          <span class="art-fstop">f/1.4 &nbsp;·&nbsp; 85mm &nbsp;·&nbsp; ISO 800</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         PORTFOLIO GALLERY (#work)
+         ============================================================ -->
+    <section id="work" class="section" aria-label="Portfolio gallery">
+      <div class="section-inner">
+
+        <div class="gallery-header">
+          <div>
+            <p class="section-label reveal">Selected Work</p>
+            <h2 class="section-title reveal reveal-delay-1">The Portfolio</h2>
+          </div>
+
+          <div class="filter-buttons" role="group" aria-label="Filter gallery by category">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+            <button class="filter-btn" data-filter="landscape">Landscape</button>
+            <button class="filter-btn" data-filter="street">Street</button>
+            <button class="filter-btn" data-filter="event">Event</button>
+          </div>
+        </div>
+
+        <!-- Masonry grid -->
+        <div class="gallery-grid" role="list">
+
+          <!-- 1: Portrait — tall -->
+          <article
+            class="gallery-item ratio-tall"
+            data-category="portrait"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Reverie — Portrait photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-portrait-1"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Reverie</h3>
+                  <span class="gallery-item-category">Portrait</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2: Landscape — wide -->
+          <article
+            class="gallery-item ratio-wide"
+            data-category="landscape"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Dusk Over the Ridge — Landscape photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-landscape-1"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Dusk Over the Ridge</h3>
+                  <span class="gallery-item-category">Landscape</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3: Street — square -->
+          <article
+            class="gallery-item ratio-square"
+            data-category="street"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Crosswalk, 6am — Street photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-street-1"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Crosswalk, 6am</h3>
+                  <span class="gallery-item-category">Street</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4: Event — cinema -->
+          <article
+            class="gallery-item ratio-cinema"
+            data-category="event"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open First Dance — Event photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-event-1"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">First Dance</h3>
+                  <span class="gallery-item-category">Event</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5: Portrait — portrait aspect -->
+          <article
+            class="gallery-item ratio-portrait"
+            data-category="portrait"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open The Quiet Hour — Portrait photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-portrait-2"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">The Quiet Hour</h3>
+                  <span class="gallery-item-category">Portrait</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6: Landscape — square -->
+          <article
+            class="gallery-item ratio-square"
+            data-category="landscape"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Still Waters — Landscape photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-landscape-2"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Still Waters</h3>
+                  <span class="gallery-item-category">Landscape</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7: Street — wide -->
+          <article
+            class="gallery-item ratio-wide"
+            data-category="street"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Rain on Neon — Street photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-street-2"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Rain on Neon</h3>
+                  <span class="gallery-item-category">Street</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8: Event — tall -->
+          <article
+            class="gallery-item ratio-tall"
+            data-category="event"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Ceremony Light — Event photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-event-2"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Ceremony Light</h3>
+                  <span class="gallery-item-category">Event</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9: Portrait — tall -->
+          <article
+            class="gallery-item ratio-tall"
+            data-category="portrait"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Window Light — Portrait photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-portrait-3"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Window Light</h3>
+                  <span class="gallery-item-category">Portrait</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10: Landscape — cinema -->
+          <article
+            class="gallery-item ratio-cinema"
+            data-category="landscape"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Fog Valley — Landscape photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-landscape-3"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Fog Valley</h3>
+                  <span class="gallery-item-category">Landscape</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11: Street — portrait aspect -->
+          <article
+            class="gallery-item ratio-portrait"
+            data-category="street"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open The Late Shift — Street photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-street-3"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">The Late Shift</h3>
+                  <span class="gallery-item-category">Street</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12: Event — square -->
+          <article
+            class="gallery-item ratio-square"
+            data-category="event"
+            role="listitem"
+            tabindex="0"
+            aria-label="Open Golden Toast — Event photo"
+          >
+            <div class="gallery-item-inner">
+              <div class="gallery-photo photo-event-3"></div>
+              <div class="gallery-photo-overlay">
+                <div class="gallery-item-meta">
+                  <h3 class="gallery-item-title">Golden Toast</h3>
+                  <span class="gallery-item-category">Event</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.gallery-grid -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LIGHTBOX
+         ============================================================ -->
+    <div
+      id="lightbox-overlay"
+      class="lightbox-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo lightbox"
+    >
+      <div class="lightbox-content">
+
+        <button id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+
+        <button id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <div class="lightbox-photo-wrap">
+          <div id="lightbox-photo" class="lightbox-photo" role="img" aria-label="Enlarged photo"></div>
+        </div>
+
+        <button id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+
+        <div class="lightbox-info">
+          <p id="lightbox-title" class="lightbox-title"></p>
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============================================================
+         ABOUT (#about)
+         ============================================================ -->
+    <section id="about" class="section" aria-label="About Alex Morgan">
+      <div class="section-inner">
+        <div class="about-grid">
+
+          <!-- Visual column -->
+          <div class="about-visual reveal">
+            <div class="about-frame-deco" aria-hidden="true"></div>
+            <div class="about-photo-frame" role="img" aria-label="Portrait of Alex Morgan"></div>
+            <div class="about-badge" aria-label="12 years of experience">
+              <span class="about-badge-num">12</span>
+              <span class="about-badge-label">Years of<br>Experience</span>
+            </div>
+          </div>
+
+          <!-- Text column -->
+          <div class="about-text">
+            <p class="section-label reveal">About</p>
+            <h2 class="section-title reveal reveal-delay-1">The Eye Behind the Lens</h2>
+
+            <p class="about-bio reveal reveal-delay-2">
+              I'm <strong>Alex Morgan</strong>, a documentary and portrait photographer based in New York City. My work lives at the intersection of candid truth and careful composition — a belief that the most powerful images are not made, but found.
+            </p>
+            <p class="about-bio reveal reveal-delay-2">
+              With over a decade behind the lens, I've covered stories across 30+ countries, worked with independent artists, global brands, and families who simply wanted their moments preserved. <strong>Every photograph is a collaboration between the subject and the light.</strong>
+            </p>
+            <p class="about-bio reveal reveal-delay-3">
+              My approach is quiet and intentional. I arrive early, stay late, and wait for the frame that tells the whole story in a single breath.
+            </p>
+
+            <div class="about-awards reveal reveal-delay-3">
+              <p class="about-awards-title">Recognition &amp; Awards</p>
+              <ul class="award-list">
+                <li>World Press Photo — Portraits Finalist, 2023</li>
+                <li>PDN Photo Annual — Documentary Excellence, 2022</li>
+                <li>Sony World Photography Award — Shortlist, 2021</li>
+                <li>Communication Arts Photography Annual, 2020</li>
+                <li>IPA International Photography Award — Gold, 2019</li>
+              </ul>
+            </div>
+
+            <p class="about-signature reveal reveal-delay-4" aria-label="Alex Morgan signature">Alex Morgan</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES (#services)
+         ============================================================ -->
+    <section id="services" class="section" aria-label="Photography services">
+      <div class="section-inner">
+
+        <p class="section-label reveal">What I Offer</p>
+        <h2 class="section-title reveal reveal-delay-1">Services &amp; Pricing</h2>
+
+        <div class="services-grid">
+
+          <!-- Portrait Sessions -->
+          <div class="service-card reveal reveal-delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="16" r="8"/>
+                <path d="M8 40c0-8.837 7.163-16 16-16s16 7.163 16 16"/>
+              </svg>
+            </div>
+            <h3 class="service-name">Portrait Sessions</h3>
+            <p class="service-price">Starting at $350</p>
+            <div class="service-divider" aria-hidden="true"></div>
+            <ul class="service-list">
+              <li>2–3 hour studio or location shoot</li>
+              <li>Up to 2 outfit changes</li>
+              <li>50+ edited high-resolution images</li>
+              <li>Private online gallery delivery</li>
+              <li>Personal use license included</li>
+              <li>Print-ready files &amp; web exports</li>
+            </ul>
+            <a href="#contact" class="service-cta">
+              Book Now
+              <svg viewBox="0 0 20 20" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Event Coverage -->
+          <div class="service-card reveal reveal-delay-2">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="10" width="36" height="28" rx="3"/>
+                <path d="M16 10V6M32 10V6M6 20h36"/>
+                <circle cx="16" cy="30" r="2"/>
+                <circle cx="24" cy="30" r="2"/>
+                <circle cx="32" cy="30" r="2"/>
+              </svg>
+            </div>
+            <h3 class="service-name">Event Coverage</h3>
+            <p class="service-price">Starting at $800</p>
+            <div class="service-divider" aria-hidden="true"></div>
+            <ul class="service-list">
+              <li>Full-day or half-day coverage</li>
+              <li>Weddings, galas &amp; celebrations</li>
+              <li>200+ edited images delivered</li>
+              <li>Sneak peek within 48 hours</li>
+              <li>Second shooter available</li>
+              <li>Album design add-on available</li>
+            </ul>
+            <a href="#contact" class="service-cta">
+              Book Now
+              <svg viewBox="0 0 20 20" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Commercial -->
+          <div class="service-card reveal reveal-delay-3">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="14" width="32" height="24" rx="2"/>
+                <circle cx="24" cy="26" r="7"/>
+                <circle cx="24" cy="26" r="3"/>
+                <circle cx="36" cy="18" r="2"/>
+                <path d="M8 20l10-6h12l10 6"/>
+              </svg>
+            </div>
+            <h3 class="service-name">Commercial</h3>
+            <p class="service-price">Starting at $1,200</p>
+            <div class="service-divider" aria-hidden="true"></div>
+            <ul class="service-list">
+              <li>Brand &amp; product photography</li>
+              <li>Full commercial usage license</li>
+              <li>Art direction &amp; mood boarding</li>
+              <li>Styling &amp; prop coordination</li>
+              <li>Retouching to brand standards</li>
+              <li>Multi-platform asset delivery</li>
+            </ul>
+            <a href="#contact" class="service-cta">
+              Book Now
+              <svg viewBox="0 0 20 20" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROCESS (#process)
+         ============================================================ -->
+    <section id="process" class="section" aria-label="How I work">
+      <div class="section-inner">
+
+        <p class="section-label reveal">The Workflow</p>
+        <h2 class="section-title reveal reveal-delay-1">How We Work Together</h2>
+
+        <div class="process-steps">
+
+          <div class="process-step reveal reveal-delay-1">
+            <div class="step-number-wrap">
+              <span class="step-number">01</span>
+            </div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 4C9.373 4 4 9.373 4 16s5.373 12 12 12 12-5.373 12-12S22.627 4 16 4z"/>
+                <path d="M16 12v8M12 16h8"/>
+              </svg>
+            </div>
+            <h3 class="step-label">Consultation</h3>
+            <p class="step-desc">We discuss your vision, goals, location options, and any creative direction to make sure we're aligned before a single frame is taken.</p>
+          </div>
+
+          <div class="process-step reveal reveal-delay-2">
+            <div class="step-number-wrap">
+              <span class="step-number">02</span>
+            </div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="8" width="24" height="18" rx="2"/>
+                <circle cx="16" cy="17" r="5"/>
+                <circle cx="16" cy="17" r="2"/>
+                <path d="M12 8V6h8v2"/>
+              </svg>
+            </div>
+            <h3 class="step-label">The Shoot</h3>
+            <p class="step-desc">On the day I guide you through the session — relaxed, unhurried, and focused entirely on authentic moments rather than manufactured poses.</p>
+          </div>
+
+          <div class="process-step reveal reveal-delay-3">
+            <div class="step-number-wrap">
+              <span class="step-number">03</span>
+            </div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 16l5 5 11-11"/>
+                <circle cx="16" cy="16" r="12"/>
+              </svg>
+            </div>
+            <h3 class="step-label">Edit &amp; Retouch</h3>
+            <p class="step-desc">Every selected image is carefully colour-graded and retouched to my signature style — luminous, honest, and built to last.</p>
+          </div>
+
+          <div class="process-step reveal reveal-delay-4">
+            <div class="step-number-wrap">
+              <span class="step-number">04</span>
+            </div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="4" width="20" height="24" rx="2"/>
+                <path d="M10 12h12M10 17h12M10 22h7"/>
+                <path d="M20 22l4 4"/>
+              </svg>
+            </div>
+            <h3 class="step-label">Deliver</h3>
+            <p class="step-desc">Your gallery is delivered via a password-protected link within the agreed timeline — full-resolution files ready to download, share, or print.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS (#testimonials)
+         ============================================================ -->
+    <section id="testimonials" class="section" aria-label="Client testimonials">
+      <div class="section-inner">
+
+        <p class="section-label reveal">Kind Words</p>
+        <h2 class="section-title reveal reveal-delay-1">What Clients Say</h2>
+
+        <div class="testimonials-grid">
+
+          <blockquote class="testimonial-card reveal reveal-delay-1">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+            </div>
+            <p class="testimonial-quote">
+              "Working with Alex felt effortless. The images from our wedding are beyond anything I could have imagined — every single frame tells a story that I want to live inside forever."
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar author-avatar-1" aria-hidden="true"></div>
+              <div>
+                <p class="author-name">Sarah &amp; James Clarke</p>
+                <p class="author-role">Wedding Clients, 2024</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal reveal-delay-2">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+            </div>
+            <p class="testimonial-quote">
+              "Alex redefined our brand imagery. The commercial shoot was meticulous, inspired, and delivered on time. Our campaign engagement tripled after we used Alex's photographs."
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar author-avatar-2" aria-hidden="true"></div>
+              <div>
+                <p class="author-name">Marcus Chen</p>
+                <p class="author-role">Creative Director, Volta Studio</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal reveal-delay-3">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+              <div class="star"></div>
+            </div>
+            <p class="testimonial-quote">
+              "My portrait session was one of the most comfortable experiences I've had in front of a camera. Alex has an extraordinary gift for making people feel genuinely seen."
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar author-avatar-3" aria-hidden="true"></div>
+              <div>
+                <p class="author-name">Priya Nair</p>
+                <p class="author-role">Author &amp; Speaker</p>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT (#contact)
+         ============================================================ -->
+    <section id="contact" class="section" aria-label="Contact Alex Morgan">
+      <div class="section-inner">
+        <div class="contact-grid">
+
+          <!-- Info column -->
+          <div class="contact-info">
+            <p class="section-label reveal">Let's Connect</p>
+            <h2 class="section-title reveal reveal-delay-1">Start a Conversation</h2>
+            <p class="contact-tagline reveal reveal-delay-2">
+              Whether you have a project in mind or simply want to talk about photography, I'd love to hear from you.
+            </p>
+
+            <div class="contact-details reveal reveal-delay-3">
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2z"/>
+                    <path d="M2 6l10 7 10-7"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Email</p>
+                  <p class="contact-detail-value">hello@alexmorgan.lens</p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Studio</p>
+                  <p class="contact-detail-value">Brooklyn, New York</p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.1a16 16 0 006 6l.53-.53a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Phone</p>
+                  <p class="contact-detail-value">+1 (212) 555-0182</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Social links -->
+            <nav class="social-links reveal reveal-delay-4" aria-label="Social media links">
+              <!-- Instagram -->
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+              <!-- Behance -->
+              <a href="#" class="social-link" aria-label="Behance">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 9H4v6h5a3 3 0 000-6zM4 6h4a2 2 0 010 4H4V6zM14 9h6M15 7h4v10h-4a3 3 0 010-6"/>
+                </svg>
+              </a>
+              <!-- LinkedIn -->
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+              <!-- 500px / camera icon -->
+              <a href="#" class="social-link" aria-label="500px">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </a>
+            </nav>
+          </div>
+
+          <!-- Form column -->
+          <div class="reveal reveal-delay-2">
+            <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="form-name">Full Name</label>
+                  <input
+                    id="form-name"
+                    type="text"
+                    class="form-control"
+                    placeholder="Jane Smith"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="form-email">Email Address</label>
+                  <input
+                    id="form-email"
+                    type="email"
+                    class="form-control"
+                    placeholder="jane@example.com"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="form-project">Project Type</label>
+                  <select id="form-project" class="form-control" required>
+                    <option value="" disabled selected>Select a service...</option>
+                    <option value="portrait">Portrait Session</option>
+                    <option value="event">Event Coverage</option>
+                    <option value="commercial">Commercial Photography</option>
+                    <option value="landscape">Landscape / Travel</option>
+                    <option value="other">Other / General Inquiry</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="form-date">Preferred Date</label>
+                  <input
+                    id="form-date"
+                    type="date"
+                    class="form-control"
+                    autocomplete="off"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="form-message">Message</label>
+                <textarea
+                  id="form-message"
+                  class="form-control"
+                  placeholder="Tell me about your project, vision, and any questions you have..."
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="form-submit">
+                Send Message
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/>
+                </svg>
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <a href="#" class="footer-logo" aria-label="LENS — back to top">LENS</a>
+
+      <p class="footer-copy">
+        &copy; 2026 Alex Morgan Photography. All rights reserved.
+      </p>
+
+      <nav class="footer-social" aria-label="Footer social links">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Behance">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 9H4v6h5a3 3 0 000-6zM4 6h4a2 2 0 010 4H4V6zM14 9h6M15 7h4v10h-4a3 3 0 010-6"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="500px">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/>
+            <circle cx="12" cy="13" r="4"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

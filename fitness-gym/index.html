@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="APEX Fitness — Premium urban gym. Push your limits with elite training programs and expert coaches." />
+  <title>APEX Fitness — Push Your Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#" class="logo">APEX</a>
+      <nav class="nav" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#programs" class="nav__link">Programs</a></li>
+          <li><a href="#schedule" class="nav__link">Classes</a></li>
+          <li><a href="#trainers" class="nav__link">Trainers</a></li>
+          <li><a href="#pricing" class="nav__link">Pricing</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#pricing" class="btn btn--green">Join Now</a>
+    </div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Premium Urban Fitness</span>
+        <h1 class="hero__title">PUSH YOUR<br /><span class="hero__title--green">LIMITS</span></h1>
+        <p class="hero__sub">Elite training programs. Expert coaches. State-of-the-art facilities. Your transformation starts today.</p>
+        <div class="hero__ctas">
+          <a href="#pricing" class="btn btn--green btn--lg">Get Started</a>
+          <a href="#schedule" class="btn btn--outline-white btn--lg">View Classes</a>
+        </div>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat"><span class="hero__stat-num" data-target="2400">0</span><span>Members</span></div>
+        <div class="hero__stat"><span class="hero__stat-num" data-target="48">0</span><span>Classes/Week</span></div>
+        <div class="hero__stat"><span class="hero__stat-num" data-target="12">0</span><span>Elite Coaches</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs section" id="programs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2>TRAINING <span class="green">PROGRAMS</span></h2>
+      </div>
+      <div class="programs__grid">
+        <div class="program-card reveal">
+          <div class="program-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><path d="M6.5 6.5h11M6.5 17.5h11M4 12h16M2 9l2 3-2 3M22 9l-2 3 2 3"/></svg>
+          </div>
+          <h3>Strength Training</h3>
+          <p>Build power and muscle with our progressive overload programs. Free weights, machines, and guided strength sessions.</p>
+          <a href="#" class="prog-link">Learn More →</a>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>HIIT Cardio</h3>
+          <p>High-intensity interval training that torches calories and boosts your metabolism for hours after every session.</p>
+          <a href="#" class="prog-link">Learn More →</a>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Yoga & Recovery</h3>
+          <p>Balance your training with mindful movement, deep stretching, and recovery sessions to keep your body performing at its peak.</p>
+          <a href="#" class="prog-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="schedule section" id="schedule">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Weekly Timetable</span>
+        <h2>CLASS <span class="green">SCHEDULE</span></h2>
+      </div>
+      <div class="schedule-filters" id="schedule-filters">
+        <button class="sched-btn active" data-day="all">All Days</button>
+        <button class="sched-btn" data-day="mon">Mon</button>
+        <button class="sched-btn" data-day="tue">Tue</button>
+        <button class="sched-btn" data-day="wed">Wed</button>
+        <button class="sched-btn" data-day="thu">Thu</button>
+        <button class="sched-btn" data-day="fri">Fri</button>
+        <button class="sched-btn" data-day="sat">Sat</button>
+      </div>
+      <div class="schedule-table">
+        <div class="sched-header">
+          <span>Class</span><span>Day</span><span>Time</span><span>Trainer</span><span>Duration</span>
+        </div>
+        <div class="sched-row reveal" data-day="mon"><span class="sched-class">Powerlifting</span><span>Monday</span><span>6:00 AM</span><span>Mike Torres</span><span>60 min</span></div>
+        <div class="sched-row reveal" data-day="mon"><span class="sched-class sched-class--hiit">HIIT Blast</span><span>Monday</span><span>12:00 PM</span><span>Aisha Grant</span><span>45 min</span></div>
+        <div class="sched-row reveal" data-day="tue"><span class="sched-class sched-class--yoga">Yoga Flow</span><span>Tuesday</span><span>7:00 AM</span><span>Sara Lim</span><span>60 min</span></div>
+        <div class="sched-row reveal" data-day="tue"><span class="sched-class">Strength Circuit</span><span>Tuesday</span><span>5:30 PM</span><span>Jake Brennan</span><span>50 min</span></div>
+        <div class="sched-row reveal" data-day="wed"><span class="sched-class sched-class--hiit">Cardio Burn</span><span>Wednesday</span><span>6:30 AM</span><span>Aisha Grant</span><span>45 min</span></div>
+        <div class="sched-row reveal" data-day="wed"><span class="sched-class">Olympic Lifting</span><span>Wednesday</span><span>7:00 PM</span><span>Mike Torres</span><span>75 min</span></div>
+        <div class="sched-row reveal" data-day="thu"><span class="sched-class sched-class--yoga">Restorative Yoga</span><span>Thursday</span><span>8:00 AM</span><span>Sara Lim</span><span>60 min</span></div>
+        <div class="sched-row reveal" data-day="thu"><span class="sched-class sched-class--hiit">Tabata</span><span>Thursday</span><span>6:00 PM</span><span>Jake Brennan</span><span>30 min</span></div>
+        <div class="sched-row reveal" data-day="fri"><span class="sched-class">Full Body Strength</span><span>Friday</span><span>6:00 AM</span><span>Mike Torres</span><span>60 min</span></div>
+        <div class="sched-row reveal" data-day="fri"><span class="sched-class sched-class--hiit">HIIT Blast</span><span>Friday</span><span>12:00 PM</span><span>Aisha Grant</span><span>45 min</span></div>
+        <div class="sched-row reveal" data-day="sat"><span class="sched-class">Bootcamp</span><span>Saturday</span><span>8:00 AM</span><span>Jake Brennan</span><span>60 min</span></div>
+        <div class="sched-row reveal" data-day="sat"><span class="sched-class sched-class--yoga">Yoga & Meditation</span><span>Saturday</span><span>10:00 AM</span><span>Sara Lim</span><span>75 min</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section class="trainers section" id="trainers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expert Coaches</span>
+        <h2>MEET YOUR <span class="green">TRAINERS</span></h2>
+      </div>
+      <div class="trainers__grid">
+        <div class="trainer-card reveal">
+          <div class="trainer-card__avatar trainer-card__avatar--1">MT</div>
+          <h3>Mike Torres</h3>
+          <p class="trainer-card__spec">Strength & Olympic Lifting</p>
+          <ul class="trainer-card__certs">
+            <li>NSCA-CSCS Certified</li>
+            <li>Former D1 Athlete</li>
+            <li>10 Years Coaching</li>
+          </ul>
+          <div class="trainer-card__socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+        <div class="trainer-card reveal">
+          <div class="trainer-card__avatar trainer-card__avatar--2">AG</div>
+          <h3>Aisha Grant</h3>
+          <p class="trainer-card__spec">HIIT & Cardio Conditioning</p>
+          <ul class="trainer-card__certs">
+            <li>ACE Certified PT</li>
+            <li>CrossFit Level 2</li>
+            <li>8 Years Coaching</li>
+          </ul>
+          <div class="trainer-card__socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+        <div class="trainer-card reveal">
+          <div class="trainer-card__avatar trainer-card__avatar--3">SL</div>
+          <h3>Sara Lim</h3>
+          <p class="trainer-card__spec">Yoga & Recovery</p>
+          <ul class="trainer-card__certs">
+            <li>RYT-500 Certified</li>
+            <li>Sports Recovery Spec.</li>
+            <li>12 Years Practice</li>
+          </ul>
+          <div class="trainer-card__socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+        <div class="trainer-card reveal">
+          <div class="trainer-card__avatar trainer-card__avatar--4">JB</div>
+          <h3>Jake Brennan</h3>
+          <p class="trainer-card__spec">Functional Fitness & Bootcamp</p>
+          <ul class="trainer-card__certs">
+            <li>NASM-CPT Certified</li>
+            <li>Military Fitness Trained</li>
+            <li>7 Years Coaching</li>
+          </ul>
+          <div class="trainer-card__socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Membership Plans</span>
+        <h2>SIMPLE <span class="green">PRICING</span></h2>
+      </div>
+      <div class="pricing__grid">
+        <div class="pricing-card reveal">
+          <div class="pricing-card__header">
+            <h3>Basic</h3>
+            <div class="pricing-card__price"><span>$</span>29<span>/mo</span></div>
+          </div>
+          <ul class="pricing-card__features">
+            <li>✓ Gym Access (6AM–10PM)</li>
+            <li>✓ Locker Room & Showers</li>
+            <li>✓ 2 Group Classes/Month</li>
+            <li>✓ Fitness Assessment</li>
+            <li class="disabled">✗ Unlimited Group Classes</li>
+            <li class="disabled">✗ Personal Training Sessions</li>
+            <li class="disabled">✗ Nutrition Coaching</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline-green">Get Started</a>
+        </div>
+        <div class="pricing-card pricing-card--featured reveal">
+          <div class="pricing-card__badge">Most Popular</div>
+          <div class="pricing-card__header">
+            <h3>Elite</h3>
+            <div class="pricing-card__price"><span>$</span>59<span>/mo</span></div>
+          </div>
+          <ul class="pricing-card__features">
+            <li>✓ 24/7 Gym Access</li>
+            <li>✓ Locker Room & Showers</li>
+            <li>✓ Unlimited Group Classes</li>
+            <li>✓ Monthly Fitness Assessment</li>
+            <li>✓ 2 PT Sessions/Month</li>
+            <li class="disabled">✗ Nutrition Coaching</li>
+            <li class="disabled">✗ Recovery Suite Access</li>
+          </ul>
+          <a href="#contact" class="btn btn--green">Get Started</a>
+        </div>
+        <div class="pricing-card reveal">
+          <div class="pricing-card__header">
+            <h3>VIP</h3>
+            <div class="pricing-card__price"><span>$</span>99<span>/mo</span></div>
+          </div>
+          <ul class="pricing-card__features">
+            <li>✓ 24/7 Gym Access</li>
+            <li>✓ Locker Room & Showers</li>
+            <li>✓ Unlimited Group Classes</li>
+            <li>✓ Weekly Fitness Assessment</li>
+            <li>✓ 4 PT Sessions/Month</li>
+            <li>✓ Nutrition Coaching</li>
+            <li>✓ Recovery Suite Access</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline-green">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BMI CALCULATOR -->
+  <section class="bmi-section section">
+    <div class="container">
+      <div class="bmi-inner">
+        <div class="bmi-info reveal">
+          <span class="section-tag">Free Tool</span>
+          <h2>BMI <span class="green">CALCULATOR</span></h2>
+          <p>Get a quick snapshot of your body mass index and understand where you stand on the health scale. Your transformation starts with awareness.</p>
+        </div>
+        <div class="bmi-calc reveal">
+          <div class="bmi-fields">
+            <div class="bmi-field">
+              <label for="bmi-height">Height (cm)</label>
+              <input type="number" id="bmi-height" placeholder="175" min="100" max="250" />
+            </div>
+            <div class="bmi-field">
+              <label for="bmi-weight">Weight (kg)</label>
+              <input type="number" id="bmi-weight" placeholder="75" min="30" max="300" />
+            </div>
+          </div>
+          <button class="btn btn--green btn--full" id="bmi-btn">Calculate BMI</button>
+          <div class="bmi-result" id="bmi-result" style="display:none">
+            <div class="bmi-result__num" id="bmi-num">—</div>
+            <div class="bmi-result__label" id="bmi-label">—</div>
+            <div class="bmi-bar">
+              <div class="bmi-bar__fill" id="bmi-bar-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Success Stories</span>
+        <h2>MEMBER <span class="green">RESULTS</span></h2>
+      </div>
+      <div class="testimonial-carousel">
+        <div class="testimonial-track" id="testimonial-track">
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <p>"Lost 28 lbs in 4 months with APEX. The HIIT classes with Aisha are killer — in the best way. This gym changed my life."</p>
+            <div class="testimonial-slide__author">
+              <div class="t-avatar">CR</div>
+              <div><strong>Carlos Reyes</strong><span>Member since 2024</span></div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <p>"Mike's strength program got me to my first 300 lb deadlift. The coaching quality here is elite. Worth every penny of the VIP membership."</p>
+            <div class="testimonial-slide__author">
+              <div class="t-avatar">JN</div>
+              <div><strong>Jessica Nguyen</strong><span>Member since 2023</span></div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <p>"I was intimidated to join a gym but the staff at APEX made me feel welcome from day one. Sara's yoga classes are the perfect balance to heavy training."</p>
+            <div class="testimonial-slide__author">
+              <div class="t-avatar">DM</div>
+              <div><strong>David Marsh</strong><span>Member since 2025</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonial-dots">
+          <button class="dot active" data-slide="0"></button>
+          <button class="dot" data-slide="1"></button>
+          <button class="dot" data-slide="2"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__info reveal">
+          <span class="section-tag">Join APEX</span>
+          <h2>START YOUR <span class="green">JOURNEY</span></h2>
+          <p>Drop us a message and one of our coaches will get back to you within 24 hours to set up your free trial session.</p>
+          <div class="contact__details">
+            <p>📍 450 Urban Fitness Ave, Downtown</p>
+            <p>📞 (555) 920-4873</p>
+            <p>🕐 Mon–Fri: 5AM–11PM | Sat–Sun: 6AM–9PM</p>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="cf-name">Full Name</label>
+            <input type="text" id="cf-name" placeholder="Your name" required />
+          </div>
+          <div class="form-field">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" placeholder="you@email.com" required />
+          </div>
+          <div class="form-field">
+            <label for="cf-goal">Your Goal</label>
+            <select id="cf-goal">
+              <option>Lose Weight</option>
+              <option>Build Muscle</option>
+              <option>Improve Endurance</option>
+              <option>General Fitness</option>
+              <option>Sport-Specific Training</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="cf-plan">Interested In</label>
+            <select id="cf-plan">
+              <option>Basic Plan ($29/mo)</option>
+              <option>Elite Plan ($59/mo)</option>
+              <option>VIP Plan ($99/mo)</option>
+              <option>Not Sure Yet</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--green btn--full">Claim Free Trial Session</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="logo">APEX</a>
+          <p>Premium urban fitness. Elite training. Real results.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#">Strength Training</a></li>
+            <li><a href="#">HIIT Cardio</a></li>
+            <li><a href="#">Yoga & Recovery</a></li>
+            <li><a href="#">Personal Training</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About APEX</a></li>
+            <li><a href="#">Our Trainers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 APEX Fitness. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
